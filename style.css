@@ -1,0 +1,503 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+
+}
+
+header {
+    width: 100%;
+    height: 100vh;
+    background-image: url("./assets/008c400b1eeb2578ed1a6a8d4d189f29e3e322f6.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 0 150px;
+
+}
+
+
+.navbar {
+    padding-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-box>h3 {
+    color: white;
+    font-family: Dancing Script;
+    font-size: 32px;
+
+}
+
+.menu_list {
+    display: flex;
+    gap: 40px;
+}
+
+
+
+.list_items {
+    color: white;
+    font-family: Open Sans;
+}
+
+.links_wrapper {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+
+.links_wrapper>button {
+    width: 156px;
+    height: 40px;
+    background-color: #FFBE33;
+    border-radius: 20px;
+    color: white;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    outline: none;
+}
+
+.right_navbar {
+    display: flex;
+    align-items: center;
+    gap: 101px;
+}
+
+.menu_box {
+    display: none;
+
+}
+
+.showcase {
+    margin-top: 204px;
+}
+
+
+.showcase>h1 {
+    font-size: 56px;
+    color: white;
+    font-family: Dancing Script;
+}
+
+
+.showcase>p {
+    width: 547px;
+    color: white;
+    font-size: 16px;
+    line-height: 21px;
+    font-family: Open Sans;
+    margin-top: 16px;
+
+}
+
+.showcase>button {
+    color: white;
+    width: 172px;
+    height: 44px;
+    background-color: #FFBE33;
+    border-radius: 44px;
+    outline: none;
+    border: none;
+    margin-top: 27px;
+}
+
+.popular_menu_card {
+    width: 47%;
+    height: 215px;
+    background-color: #222831;
+    border-radius: 5px;
+    padding: 0 15px;
+
+
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+}
+
+.popular_menu_card_right>h2 {
+    color: white;
+    font-size: 24px;
+    font-family: Dancing Script;
+}
+
+.popular_menu_card_right>p {
+    font-family: Dancing Script;
+    font-size: 40px;
+    color: white;
+    margin-top: 10px;
+}
+
+.popular_menu_card_right>button {
+    color: white;
+    width: 100%;
+    height: 44px;
+    background-color: #FFBE33;
+    border-radius: 44px;
+    outline: none;
+    border: none;
+    margin-top: 10px;
+
+}
+
+.popular_menu_wrapper {
+    display: flex;
+    justify-content: space-between;
+}
+
+.first_section {
+    padding: 0 150px;
+    margin-top: 90px;
+}
+
+.name {
+    font-family: Dancing Script;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 40px;
+    leading-trim: NONE;
+    line-height: 48px;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    margin-top: 90px;
+
+}
+
+.card_holder_list {
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    margin-top: 45px;
+    color: black;
+}
+
+span>a {
+    width: 68px;
+    height: 38px;
+    border-radius: 25px;
+    background-color: #222831;
+    padding: 8px 25px;
+    color: white;
+
+}
+
+.cards_list>a {
+    color: black;
+}
+
+.card_box {
+    width: 327px;
+    height: auto;
+    background-color: #222831;
+    border-radius: 15px;
+
+}
+
+.box_img {
+    width: 100%;
+    height: 215px;
+    background-color: #F1F2F3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px 15px 0 45px;
+}
+
+.box_img>img {
+    width: 197px;
+    height: 145px;
+
+
+}
+
+.card_box>p {
+    margin: 9px 54px 0 25px;
+    font-family: Open Sans;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 15px;
+    leading-trim: NONE;
+    line-height: 22.5px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: white;
+
+}
+
+.box_title {
+    margin: 24px 193px 0 25px;
+    font-family: Open Sans;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 20px;
+    leading-trim: NONE;
+    line-height: 24px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: white;
+
+}
+
+.card_bottom_part {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 25px 25px 25px 25px;
+}
+
+.card_bottom_part>button {
+    width: 40px;
+    height: 40px;
+    background-color: #FFBE33;
+    border-radius: 40px;
+    outline: none;
+    border: none;
+
+}
+
+.card_bottom_part>p {
+    color: white;
+    font-family: Open Sans;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    leading-trim: NONE;
+    line-height: 19.2px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+
+
+}
+
+.card_wrapper_menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    row-gap: 25px;
+    justify-content: center;
+    margin-top: 45px;
+    padding: 0 150px;
+}
+
+.View {
+    width: 188px;
+    height: 44px;
+    background-color: #FFBE33;
+    border-radius: 45px;
+    border: none;
+    outline: none;
+    font-family: Open Sans;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    leading-trim: NONE;
+    line-height: 24px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: white;
+    margin-top: 45px;
+    margin-bottom: 90px;
+
+}
+
+.art_wrapper {
+    width: 100%;
+    height: auto;
+    background-color: #222831;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+
+}
+
+.art_wrapper_burger>img {
+    width: 445px;
+    height: 607px;
+    margin: 90px 85px 90px 205px;
+   
+}
+
+.art_wrapper_text {
+    width: 540px;
+    margin: 265px 164px 340px 0;
+}
+
+.art_wrapper_text>h2 {
+    margin-bottom: 16px;
+    font-family: Dancing Script;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 40px;
+    leading-trim: NONE;
+    line-height: 48px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: white;
+}
+
+.art_wrapper_text>p {
+    font-family: Open Sans;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    leading-trim: NONE;
+    line-height: 24px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: white;
+}
+
+.art_wrapper_text>button {
+    margin-top: 32px;
+    width: 171px;
+    height: 44px;
+    background-color: #FFBE33;
+    border-radius: 45px;
+    border: none;
+    outline: none;
+    font-family: Open Sans;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    leading-trim: NONE;
+    line-height: 24px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: white;
+}
+
+
+@media (max-width: 1034px) {
+    header {
+        padding: 0 47px;
+    }
+
+    .right_navbar {
+        gap: 30px;
+    }
+
+    .showcase>p {
+        width: 425px;
+
+    }
+
+    .first_section {
+        padding: 0 47px;
+    }
+
+    .popular_menu_card {
+        width: 30%;
+    }
+
+   
+
+    .art_wrapper_burger>img{
+        gap: 35px;
+    }
+
+    
+
+
+}
+
+@media (max-width: 760px) {
+    .right_navbar {
+        display: none;
+    }
+
+    .showcase>h1 {
+        width: 225px;
+    }
+
+    .showcase>p {
+        width: 385px;
+    }
+
+    .menu_box {
+        display: block;
+    }
+
+    .popular_menu_card>img {
+        width: 175px;
+
+    }
+
+    .popular_menu_card {
+        flex-direction: column;
+        height: auto;
+        padding: 20px 0;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .popular_menu_card_right {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+
+}
+
+@media(max-width:480px) {
+    .showcase>p {
+        width: 100%;
+    }
+
+    .popular_menu_wrapper {
+        flex-direction: column;
+        row-gap: 45px;
+
+    }
+
+    .popular_menu_card {
+        width: 100%;
+    }
+
+    .art_wrapper{
+        
+        
+        display: flex;
+       flex-direction: column-reverse;
+    }
+    .art_wrapper_text>p {
+       
+    margin: 0 auto;
+      
+    }
+
+    .art_wrapper_text>h2{
+        margin: 0 auto;
+        max-width: 60%;
+
+    }
+
+    .art_wrapper_text>button{
+        margin: 0 105px;
+        
+    }
+    
+
+   
+
+    .art_wrapper_burger>img{
+        margin: 0 15px;
+    }
+
+
+
+
+
+}
